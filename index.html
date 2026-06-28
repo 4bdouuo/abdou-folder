@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Rock Paper Scissors</title>
+
+    <link rel="stylesheet" href="index.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- PLAYER -->
+
+        <div class="box">
+
+            <h1>PLAYER</h1>
+
+            <div id="player-choice">
+                ?
+            </div>
+
+        </div>
+
+
+
+        <!-- COMPUTER -->
+
+        <div class="box">
+
+            <h1>COMPUTER</h1>
+
+            <div id="computer-choice">
+                ?
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- BUTTONS -->
+
+    <div class="buttons">
+
+        <button onclick="play('rock')">
+            ROCK
+        </button>
+
+        <button onclick="play('paper')">
+            PAPER
+        </button>
+
+        <button onclick="play('scissors')">
+            SCISSORS
+        </button>
+
+    </div>
+
+
+
+    <!-- RESULT -->
+
+    <h2 id="result">
+        Choose Your Move
+    </h2>
+
+
+
+    <!-- REFRESH -->
+
+    <button class="refresh"
+    onclick="location.reload()">
+
+        REFRESH
+
+    </button>
+
+
+
+<script src="index.js"></script>
+
+
+
+</script>
+
+</body>
+</html>
